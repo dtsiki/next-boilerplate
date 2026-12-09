@@ -8,7 +8,6 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true },
   basePath: `/${repoName}`,
   assetPrefix: `/${repoName}/`,
-  partialPrefetching: true,
 };
 
 export default nextConfig;
